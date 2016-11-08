@@ -59,12 +59,12 @@ Is it available on my OS/device?
 
 Yes, as soon as you have access to a browser it’s available to you. But we went behind that and added:
 
-    a Chrome extension ;
-    a Firefox extension ;
-    a Cozy application (if you want to self-host it) ;
-    and the official site.
+a [Chrome extension](https://chrome.google.com/webstore/detail/lesspass/lcmbpoclaodbgkbjafnkbbinogcbnjih);
+a [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/lesspass/);
+a [Cozy application](https://github.com/lesspass/cozy@master) (if you want to self-host it);
+and the official [site](https:/lesspass.com/).
 
-What about complex password rules?
+## What about complex password rules?
 
 Sometimes some sites have specific password rules. For instance, some banks only accept passwords with numbers. So you have to remember both a strong password and the its complex rules.
 
@@ -133,4 +133,4 @@ We are not sponsored by any company, developing LessPass is done during our free
 
 If you have comments or questions, feel free to email us at **contact@lesspass.com**
 
-I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and many returns on the product !
+I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and many returns on the product!
