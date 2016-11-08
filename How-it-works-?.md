@@ -43,3 +43,9 @@ function _deriveEncryptedLogin(encryptedLogin, site, passwordOptions = {length: 
   return derivedHash.substring(0, passwordOptions.length);
 }
 ```
+The source code is very small, I invite you to [have a look](https://github.com/lesspass/core/blob/master/index.js).
+
+## What does it look like ?
+
+A picture is worth a thousand words:
+![demo](https://cdn-images-1.medium.com/max/800/1*wgrq2WIxhyBSfL1Tbr5Qbw.gif)
