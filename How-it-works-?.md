@@ -54,3 +54,79 @@ A picture is worth a thousand words:
 The simplest way to try it (even if you are on your phone or on your grand-mother’s computer) is to use the official website [https://lesspass.com/](https://lesspass.com/); then type your site, login and master password, the password will be generated on the fly so you just have to copy (with button or keyboard).
 
 Try it on your phone, on another computer, offline, it will give the same result. No need to sync.
+
+Is it available on my OS/device?
+
+Yes, as soon as you have access to a browser it’s available to you. But we went behind that and added:
+
+    a Chrome extension ;
+    a Firefox extension ;
+    a Cozy application (if you want to self-host it) ;
+    and the official site.
+
+What about complex password rules?
+
+Sometimes some sites have specific password rules. For instance, some banks only accept passwords with numbers. So you have to remember both a strong password and the its complex rules.
+
+Well, we built a “connected” version to tackle that. It works by saving your password’s profile, i.e. everything –except the master password and the generated password– to be able to generate the password. Then, next time you need this password you just have to select the profile and type the master password.
+
+Here is what a profile looks like:
+
+{
+    "id": "40d31aef-7f91-8bc9-41ce-2f47477ad8c4",
+    "login": "38491092",
+    "site": "www.ingdirect.fr",
+    "lowercase": false,
+    "uppercase": false,
+    "symbols": false,
+    "numbers": true,
+    "counter": 1,
+    "length": 6,
+    "created": "2016-10-10T12:15:17.354990Z",
+    "modified": "2016-10-10T12:15:17.355023Z"
+}
+
+Below is a user connecting to it’s account to use his bank’s account profile:
+The connected version can help you save complex profiles.
+Self Hosted
+
+You can host your own LessPass database if you do not want to use the official one. The requirement for self-hosting is to have docker and docker-compose installed on your machine.
+
+Then run the following command, type your domain name and the tool does the rest:
+
+bash <(curl -s https://raw.githubusercontent.com/lesspass/lesspass/master/lesspass.sh)
+
+How do I change a password without changing my master password?
+
+That’s the purpose of the counter field in the options field set, increment it and you will get a new password.
+How to contribute?
+
+    If you are scientist, help us to write a white paper ;
+    Send pull-request to improve or fix the source code ;
+    Drop us a line on github ;
+    Rate the Firefox extension or the Chrome one ;
+    Send us to the stars on github ;
+
+Road Map
+
+    Mobile (beginning 2017) ;
+    Encryption of client-side profiles ;
+    White Book.
+
+Open Culture
+
+LessPass is open source (GPLv3 license), we refuse to install cookies, analysis tools on our applications (there are no Google Analytics, or links to external services on our tools).
+
+We host our code on Vultr’s servers and our DNS are managed by Gandi .
+
+We really like the idea of ​​an open culture: all bugs that we find are visible.
+
+We document our algorithms and our approach: no magic, no black box.
+
+We love feedback and your ideas to improve the tool: We are aware of some limitations (change of master password, for example) but we are working to improve the product.
+
+We are not sponsored by any company, developing LessPass is done during our free time.
+
+If you have comments or questions, feel free to email us at contact@lesspass.com
+
+I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and many returns on the product !
