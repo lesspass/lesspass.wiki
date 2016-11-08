@@ -115,9 +115,9 @@ Road Map
 
 Open Culture
 
-LessPass is open source (GPLv3 license), we refuse to install cookies, analysis tools on our applications (there are no Google Analytics, or links to external services on our tools).
+LessPass is open source (GPLv3 license), we refuse to install cookies, analysis tools on our applications (**there are no Google Analytics, or links to external services on our tools**).
 
-We host our code on Vultr’s servers and our DNS are managed by Gandi .
+We host our code on [Vultr’s](http://www.vultr.com/?ref=6830452) servers and our DNS are managed by [Gandi](https://www.gandi.net/).
 
 We really like the idea of ​​an open culture: all bugs that we find are visible.
 
@@ -127,6 +127,6 @@ We love feedback and your ideas to improve the tool: We are aware of some limita
 
 We are not sponsored by any company, developing LessPass is done during our free time.
 
-If you have comments or questions, feel free to email us at contact@lesspass.com
+If you have comments or questions, feel free to email us at **contact@lesspass.com**
 
 I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and many returns on the product !
