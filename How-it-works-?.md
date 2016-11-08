@@ -16,9 +16,9 @@ The trick is to compute passwords rather than generate and store random password
 
 LessPass is different from other password managers that you can find on the Internet because:
 
-    It does not save your passwords in a database ;
-    It does not need to sync your devices together ;
-    It is open source (source code can be audited).
+ * It does not save your passwords in a database ;
+ * It does not need to sync your devices together ;
+ * It is open source (source code can be audited).
 
 The system uses a [pure function](https://en.wikipedia.org/wiki/Pure_function), i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will returns a unique password.
 
