@@ -55,7 +55,7 @@ The simplest way to try it (even if you are on your phone or on your grand-mothe
 
 Try it on your phone, on another computer, offline, it will give the same result. No need to sync.
 
-Is it available on my OS/device?
+## Is it available on my OS/device?
 
 Yes, as soon as you have access to a browser it’s available to you. But we went behind that and added:
 
