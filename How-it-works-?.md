@@ -48,4 +48,9 @@ The source code is very small, I invite you to [have a look](https://github.com/
 ## What does it look like ?
 
 A picture is worth a thousand words:
+
 ![demo](https://cdn-images-1.medium.com/max/800/1*wgrq2WIxhyBSfL1Tbr5Qbw.gif)
+
+The simplest way to try it (even if you are on your phone or on your grand-mother’s computer) is to use the official website [https://lesspass.com/](https://lesspass.com/); then type your site, login and master password, the password will be generated on the fly so you just have to copy (with button or keyboard).
+
+Try it on your phone, on another computer, offline, it will give the same result. No need to sync.
