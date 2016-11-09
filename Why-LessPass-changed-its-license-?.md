@@ -2,7 +2,7 @@
 
 **TL;DR:** An open community starts with a good license. That’s why we decided to change LessPass license from `MIT` to `GPLv3`.
 
-When we started the project we wanted a permissive license in order to be **developers-friendly**. In my head I thought, If someone want to use `lesspass-core` in his software (closed or open source) he can. So when we initiated the repo, in November 2015, we chose the MIT license.
+When we started the project we wanted a permissive license in order to be **developers-friendly**. If someone want to use `lesspass-core` in his software (closed or open source) he can. So when we initiated the repo, in November 2015, we chose the MIT license.
 
 > But what’s the biggest problem an open source password manager can encounter ?
 
@@ -10,7 +10,7 @@ In my opinion, it's that someone found a breach in the code and don’t share it
 
 As open source softwares will include our code, we as a community should be able to review the code to see if there bugs or regressions as well as improve as a whole.
 
-The bigger the community become the more interesting it will be for an attacker to try to crack LessPass. So, we need to **encourage our community to go on the right direction and this should be done by desgin** not accidentally.
+The bigger the community become the more interesting it will be for an attacker to crack LessPass. So, we need to **encourage our community to go in the right direction and this should be done by design** not accidentally.
 
 This is in order to fight our –developers– bias to do highly technical stuff that only a few can use, and instead think **how we can offer, not just more, but better freedom to the community**. As without our community we don't exists.
 
@@ -39,4 +39,4 @@ We choose the [GNU General Public License v3.0](http://choosealicense.com/licens
 
 With Édouard we think about the community we want to build. We want to protect our community from dangerous things that can happen as much as we can.
 
-We thanks Taziden and Aerill for expressing their views on the subject. It helped me to ask me some questions.
+We thanks Taziden and Aerill for expressing their views on the subject. It helped us to ask me some questions.
