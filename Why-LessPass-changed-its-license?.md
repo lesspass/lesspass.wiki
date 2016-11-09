@@ -1,5 +1,3 @@
-# Why LessPass changed its license ?
-
 **TL;DR:** An open community starts with a good license. That’s why we decided to change LessPass license from `MIT` to `GPLv3`.
 
 When we started the project we wanted a permissive license in order to be **developers-friendly**. If someone want to use `lesspass-core` in his software (closed or open source) he can. So when we initiated the repo, in November 2015, we chose the MIT license.
