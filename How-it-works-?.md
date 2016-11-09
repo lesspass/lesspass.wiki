@@ -59,10 +59,10 @@ Try it on your phone, on another computer, offline, it will give the same result
 
 Yes, as soon as you have access to a browser it’s available to you. But we went behind that and added:
 
-a [Chrome extension](https://chrome.google.com/webstore/detail/lesspass/lcmbpoclaodbgkbjafnkbbinogcbnjih);
-a [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/lesspass/);
-a [Cozy application](https://github.com/lesspass/cozy@master) (if you want to self-host it);
-and the official [site](https:/lesspass.com/).
+* a [Chrome extension](https://chrome.google.com/webstore/detail/lesspass/lcmbpoclaodbgkbjafnkbbinogcbnjih);
+* a [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/lesspass/);
+* a [Cozy application](https://github.com/lesspass/cozy@master) (if you want to self-host it);
+* and the official [site](https:/lesspass.com/).
 
 ## What about complex password rules?
 
