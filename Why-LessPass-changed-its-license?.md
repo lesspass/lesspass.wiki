@@ -4,9 +4,10 @@ When we started the project we wanted a permissive license in order to be **deve
 
 > But what’s the biggest problem an open source password manager can encounter ?
 
-In my opinion, it's that someone found a breach in the code and don’t share it with the community.
+In my opinion, it would be that someone found a breach in the code and don’t share it with the community.
 
-As open source softwares will include our code, we as a community should be able to review the code to see if there are bugs or regressions as well as improve as a whole.
+As open source softwares will include our code, we as a community should be able to review the code to see if there are bugs, regressions or if improvements were made.
+
 
 The bigger the community becomes, the more interesting it will be for an attacker to crack LessPass. So, we need to **encourage our community to go in the right direction and this should be done by design**, not accidentally.
 
@@ -37,4 +38,4 @@ We choose the [GNU General Public License v3.0](http://choosealicense.com/licens
 
 With Édouard we think about the community we want to build. We want to protect our community from dangerous things that can happen as much as we can.
 
-We thanks Taziden and Aerill for expressing their views on the subject. It helped us to ask me some questions.
+We thank Taziden and Aerill for expressing their views on the subject. It helped us to ask ourself the right questions.
