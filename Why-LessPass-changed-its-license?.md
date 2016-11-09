@@ -4,7 +4,7 @@ When we started the project we wanted a permissive license in order to be **deve
 
 > But what’s the biggest problem an open source password manager can encounter ?
 
-In my opinion, it would be that someone found a breach in the code and don’t share it with the community.
+In our opinion, it would be that someone found a breach in the code and don’t share it with the community.
 
 As open source softwares will include our code, we as a community should be able to review the code to see if there are bugs, regressions or if improvements were made.
 
