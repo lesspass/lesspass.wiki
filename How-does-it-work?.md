@@ -1,4 +1,4 @@
-Managing your Internet passwords is not easy. You probably use a password manager to help you. The system is simple, the tool generates random passwords whenever you need them and save them into a file protected with a strong password.
+Managing your Internet passwords is not easy. You probably use a password manager to help you. The system is simple, the tool generates random passwords whenever you need them and saves them into a file protected with a strong password.
 
 This system is very robust, you only need to remember one password to rule them all! Now you have a unique password for each site on the Internet.
 
@@ -8,7 +8,7 @@ I have used this system for a long time. But every time I met the same problems:
 * How do I access a password on my parents’ computer without installing my password manager?
 * How do I access a password on my phone, without any installed app?
 
-So I searched for a simpler solution and as none satisfied all those criterion I created LessPass.
+So I searched for a simpler solution and as none satisfied all those criteria I created LessPass.
 
 The trick is to compute passwords rather than generate and store random passwords.
 
@@ -17,10 +17,10 @@ The trick is to compute passwords rather than generate and store random password
 LessPass is different from other password managers that you can find on the Internet because:
 
  * It does not save your passwords in a database ;
- * It does not need to sync your devices together ;
+ * It does not need to sync your devices ;
  * It is open source (source code can be audited).
 
-The system uses a [pure function](https://en.wikipedia.org/wiki/Pure_function), i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will returns a unique password.
+The system uses a [pure function](https://en.wikipedia.org/wiki/Pure_function), i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will return a unique password.
 
 No need to save your passwords in an encrypted file. You just need to access the tool to recalculate a password from information that you know (mostly the login).
 
@@ -51,13 +51,13 @@ A picture is worth a thousand words:
 
 ![demo](https://cdn-images-1.medium.com/max/800/1*wgrq2WIxhyBSfL1Tbr5Qbw.gif)
 
-The simplest way to try it (even if you are on your phone or on your grand-mother’s computer) is to use the official website [https://lesspass.com/](https://lesspass.com/); then type your site, login and master password, the password will be generated on the fly so you just have to copy (with button or keyboard).
+The simplest way to try it (even if you are on your phone or on your grand-mother’s computer) is to use the official website [https://lesspass.com/](https://lesspass.com/) to type in your site, login and master password. The password will be generated on the fly so you just have to copy it (using the button or the keyboard).
 
-Try it on your phone, on another computer, offline, it will give the same result. No need to sync.
+Try it on your phone, on another computer, even offline, it will give the same result. No need to sync.
 
 ## Is it available on my OS/device?
 
-Yes, as soon as you have access to a browser it’s available to you. But we went behind that and added:
+Yes, as soon as you have access to a browser it’s available to you. But we went beyond that and added:
 
 * a [Chrome extension](https://chrome.google.com/webstore/detail/lesspass/lcmbpoclaodbgkbjafnkbbinogcbnjih);
 * a [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/lesspass/);
@@ -66,7 +66,7 @@ Yes, as soon as you have access to a browser it’s available to you. But we wen
 
 ## What about complex password rules?
 
-Sometimes some sites have specific password rules. For instance, some banks only accept passwords with numbers. So you have to remember both a strong password and the its complex rules.
+Sometimes sites have specific password rules. For instance, some banks only accept passwords made of numbers. So you have to remember both a strong password and the complex rules.
 
 Well, we built a “connected” version to tackle that. It works by saving your password’s profile, i.e. everything –**except the master password and the generated password**– to be able to generate the password. Then, next time you need this password you just have to select the profile and type the master password.
 
@@ -105,10 +105,10 @@ That’s the purpose of the counter field in the options field set, increment it
 
 ## How to contribute?
 
-* If you are scientist, help us to write a white paper ;
-* Send pull-request to improve or fix the source code ;
+* If you are a scientist, help us write a white paper ;
+* Send pull requests to improve or fix the source code ;
 * Drop us a line on github ;
-* Rate the Firefox extension or the Chrome one ;
+* Rate the Firefox or Chrome extension ;
 * Send us to the stars on github ;
 
 ## Road Map
@@ -127,10 +127,10 @@ We really like the idea of ​​an open culture: all bugs that we find are visi
 
 We document our algorithms and our approach: no magic, no black box.
 
-We love feedback and your ideas to improve the tool: We are aware of some limitations (change of master password, for example) but we are working to improve the product.
+We love feedback and your ideas to improve the tool: we are aware of some limitations (change of master password, for example) but we are working to improve the product.
 
 We are not sponsored by any company, developing LessPass is done during our free time.
 
 If you have comments or questions, feel free to email us at **contact@lesspass.com**
 
-I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and many returns on the product!
+I want to thank [Édouard Lopez](https://twitter.com/edouard_lopez) for all the work on user experience and great feedback on the product!
