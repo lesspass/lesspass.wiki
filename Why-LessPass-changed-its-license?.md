@@ -6,10 +6,7 @@ When we started the project we wanted a permissive license in order to be **deve
 
 In our opinion, it would be that someone found a breach in the code and don’t share it with the community.
 
-As open source softwares will include our code, we as a community should be able to review the code to see if there are bugs, regressions or if improvements were made.
-
-
-The bigger the community becomes, the more interesting it will be for an attacker to crack LessPass. So, we need to **encourage our community to go in the right direction and this should be done by design**, not accidentally.
+As a community we are in ability to study open source code other programs. The bigger the community becomes, the more interesting it will be for an attacker to crack LessPass. So, we need to **encourage our community to go in the right direction and this should be done by design**, not accidentally.
 
 The goal is to fight our –developers– bias to do highly technical stuff that only a few can use, and instead think **how we can offer, not just more, but better freedom to the community**. As without our community we don't exists.
 
