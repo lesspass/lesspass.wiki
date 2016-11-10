@@ -62,7 +62,7 @@ Yes, as soon as you have access to a browser it’s available to you. But we wen
 * a [Chrome extension](https://chrome.google.com/webstore/detail/lesspass/lcmbpoclaodbgkbjafnkbbinogcbnjih);
 * a [Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/lesspass/);
 * a [Cozy application](https://github.com/lesspass/cozy@master) (if you want to self-host it);
-* and the official [site](https:/lesspass.com/).
+* and the official [site](https:/lesspass.com/) (for more security use browser extensions).
 
 ## What about complex password rules?
 
