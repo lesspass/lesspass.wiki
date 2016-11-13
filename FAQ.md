@@ -15,3 +15,13 @@ We remove auto-fill generated password because :
  * web extension load LessPass script on every site even if you don't open the extension. We don't want that.
 
 So we remove the functionality
+
+## You should never save your master password
+
+Your master password should not be saved, even encrypted on a database. Databases are stolen. If you create an account on LessPass Database to save your profiles, you should not use your master password. You should use the LessPass generated password for site `lesspass.com` and your `email`.
+There is a feature on the login form to do so:
+
+ * enter your master password in the password field
+ * click on the checkbox `Check me if you want to use your master password here.` **It will replace your master password into a LessPass generated password with default password profile.**
+
+![login form](http://i.imgur.com/voejbcy.png)
