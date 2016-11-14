@@ -18,11 +18,15 @@ So we remove the feature.
 
 ## You should never save your master password
 
-Your master password should not be saved, even encrypted on a database. Databases get stolen. If you create an account on LessPass Database to save your profiles, you should not use your master password. You should use the LessPass generated password for site `lesspass.com` and your `email`.
-There is a feature on the login form to do so:
+Even encrypted on a database, passwords got stolen, so do databases. 
 
- * enter your email
- * enter your master password in the password field
- * click on the checkbox `Check me if you want to use your master password here.` **It will replace your master password into a LessPass generated password with default password profile.**
+If you create an account on LessPass Database to save your profiles, don't use your master password! Instead use a LessPass generated password.
 
-![login form](http://i.imgur.com/voejbcy.png)
+To prevent users from doing this mistake, we added a new feature on the login form:
+
+> [ ] Check me if you want to use your master password here.
+
+![login form: check to use generated password](http://i.imgur.com/voejbcy.png)
+
+This will replace your master password into a LessPass generated password with default password profile.
+
