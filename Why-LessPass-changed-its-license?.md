@@ -31,7 +31,7 @@ Now, imagine someone, let's call him _John Doe_, is making a closed-source softw
 
 One way for us to do that is through the license we use and it should forbid the above mentioned use-case.
 
-We choose the [GNU General Public License v3.0](http://choosealicense.com/licenses/gpl-3.0/), aka `GNU GPLv3`, which is a license that forbids our software to be used in a distributed closed source software. _Distributed_ means _share to each of a number of recipients_. So if someone want to use LessPass in a closed source software without distributing it, he can. Actually one company making closed software is using `lesspass-cli`, and it’s totally find. But if he try to distribute it, **he should open the source code to be compliant with the license**.
+We choose the [GNU General Public License v3.0](http://choosealicense.com/licenses/gpl-3.0/), aka `GNU GPLv3`, which is a license that forbids our software to be used in a distributed closed source software. _Distributed_ means _share to each of a number of recipients_. So if someone want to use LessPass in a closed source software without distributing it, he can. Actually one company making closed software is using `lesspass-cli`, and it’s totally fine. But if he try to distribute it, **he should open the source code to be compliant with the license**.
 
 With Édouard we think about the community we want to build. We want to protect our community from dangerous things that can happen as much as we can.
 
