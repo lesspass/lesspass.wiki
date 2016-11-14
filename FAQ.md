@@ -7,18 +7,18 @@ store password in an encrypted vault | compute a unique password for every site 
 | "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
 
 
-## Why there is no auto-fill functionality in the web extension
+## Why there is no auto-fill feature in the web extension?
 
-We remove auto-fill generated password because :
+We remove auto-fill generated password for the following reasons:
 
- * auto-fill generated password came with breaches (see last LastPass breach)
- * web extension load LessPass script on every site even if you don't open the extension. We don't want that.
+ * auto-fill generated password came with breaches (see last [LastPass breach](https://news.ycombinator.com/item?id=12171547)) ;
+ * require to inject a script on every page, even if you don't open the extension, to get the auto-fill. We don't want that.
 
-So we remove the functionality
+So we remove the feature.
 
 ## You should never save your master password
 
-Your master password should not be saved, even encrypted on a database. Databases are stolen. If you create an account on LessPass Database to save your profiles, you should not use your master password. You should use the LessPass generated password for site `lesspass.com` and your `email`.
+Your master password should not be saved, even encrypted on a database. Databases get stolen. If you create an account on LessPass Database to save your profiles, you should not use your master password. You should use the LessPass generated password for site `lesspass.com` and your `email`.
 There is a feature on the login form to do so:
 
  * enter your email
