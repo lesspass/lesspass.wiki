@@ -21,6 +21,7 @@ So we remove the functionality
 Your master password should not be saved, even encrypted on a database. Databases are stolen. If you create an account on LessPass Database to save your profiles, you should not use your master password. You should use the LessPass generated password for site `lesspass.com` and your `email`.
 There is a feature on the login form to do so:
 
+ * enter your email
  * enter your master password in the password field
  * click on the checkbox `Check me if you want to use your master password here.` **It will replace your master password into a LessPass generated password with default password profile.**
 
