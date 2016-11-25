@@ -4,7 +4,7 @@ Feel free to contribute, fix and improve the wiki.
 
 [FAQ](FAQ)
 
-[Running lesspass behind your own proxy](Running-lesspass-behind-your-own-proxy)
+[Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
 
 ## Blog posts
 
