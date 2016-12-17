@@ -30,3 +30,10 @@ To prevent users from doing this mistake, we added a new feature on the login fo
 
 This will replace your master password into a LessPass generated password with default password profile.
 
+## How much does LessPass cost per year?
+
+ * servers and backups on Vultr : $180
+ * domain name on Gandi: $15
+ * SSL certificate on Comodo: 5$ 
+
+LessPass cost $200/year
