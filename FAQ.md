@@ -36,4 +36,4 @@ This will replace your master password into a LessPass generated password with d
  * domain name on Gandi: $15
  * SSL certificate on Comodo: 5$ 
 
-LessPass cost $200/year
+To operate properly LessPass costs us $200/year. For you the service is free.
