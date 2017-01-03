@@ -24,9 +24,9 @@ If you create an account on LessPass Database to save your profiles, don't use y
 
 To prevent users from doing this mistake, we added a new feature on the login form:
 
-> [ ] Check me if you want to use your master password here.
+> click me to transform into a LessPass password
 
-![login form: check to use generated password](http://i.imgur.com/voejbcy.png)
+![login form: check to use generated password](http://i.imgur.com/AXLmZdt.png)
 
 This will replace your master password into a LessPass generated password with default password profile.
 
