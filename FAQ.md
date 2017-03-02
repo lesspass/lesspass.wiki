@@ -35,3 +35,31 @@ This will replace your master password into a LessPass generated password with d
  * SSL certificate on Comodo: 5$ 
 
 To operate properly LessPass costs us $200/year. For you the service is free.
+
+## Does lesspass use a hosted database?
+You can use LessPass offline without any database.
+But we all know sites with stupid password rules. For example, my bank only allows numbers. I don't want to remember those options (=no letters, no symbols, length of 8, etc) 
+
+So we created a "connected" version to help users to memorize complex password profiles.
+
+
+## What information are saved in LessPass Database?
+We save your email and password.
+We save your password profiles when you click the save button.
+
+A password profile looks like this:
+
+     {
+        "id": "01af05117-429f-953e-zz2f-1a1125471d179",
+        "login": "contact@lesspass.com",
+        "site": "example.org",
+        "lowercase": false,
+        "uppercase": false,
+        "symbols": false,
+        "numbers": true,
+        "counter": 1,
+        "length": 8,
+        "version": 2,
+        "created": "2016-11-10T10:57:25.147095Z",
+        "modified": "2017-02-08T12:42:34.880316Z"
+    }
