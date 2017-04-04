@@ -1,4 +1,4 @@
-## How does this compare with KeePass ?
+## How does this compare with KeePass?
 
 | Keepass | LessPass |
 | ---- | ---- |
@@ -6,6 +6,11 @@ store password in an encrypted vault | compute a unique password for every site 
 | While this is great, you need a way to sync your vault between all your devices | No need to sync your passwords.
 | "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
 
+## Why no Desktop App?
+There is a desktop application built with electron: [LessPass Desktop](https://github.com/lesspass/desktop).
+But we removed the download from the site because there were not many downloads. In addition it costs us time to maintain and money for hosting.
+
+But you can build the application if you want.
 
 ## Why there is no auto-fill feature in the web extension?
 
