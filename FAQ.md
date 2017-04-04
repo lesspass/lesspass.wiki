@@ -63,3 +63,9 @@ A password profile looks like this:
         "created": "2016-11-10T10:57:25.147095Z",
         "modified": "2017-02-08T12:42:34.880316Z"
     }
+
+## Where can I find binairies for the desktop apps for Windows? [#191](https://github.com/lesspass/lesspass/issues/191)
+
+We removed the download from the site due to the low number of downloads relative to the **cost to maintain**/host it.
+ 
+You can still [build `desktop` app](https://github.com/lesspass/desktop) from the repo.
