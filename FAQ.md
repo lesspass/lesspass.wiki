@@ -7,10 +7,9 @@ store password in an encrypted vault | compute a unique password for every site 
 | "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
 
 ## Why no Desktop App?
-There is a desktop application built with electron: [LessPass Desktop](https://github.com/lesspass/desktop).
-But we removed the download from the site because there were not many downloads. In addition it costs us time to maintain and money for hosting.
+There is a desktop application built with electron. You can build it from the [repository](https://github.com/lesspass/desktop). 
 
-But you can build the application if you want.
+But we removed the download from the site due to the low number of downloads relative to the **cost to maintain**/host it.
 
 ## Why there is no auto-fill feature in the web extension?
 
@@ -68,9 +67,3 @@ A password profile looks like this:
         "created": "2016-11-10T10:57:25.147095Z",
         "modified": "2017-02-08T12:42:34.880316Z"
     }
-
-## Where can I find binairies for the desktop apps for Windows? [#191](https://github.com/lesspass/lesspass/issues/191)
-
-We removed the download from the site due to the low number of downloads relative to the **cost to maintain**/host it.
- 
-You can still [build `desktop` app](https://github.com/lesspass/desktop) from the repo.
