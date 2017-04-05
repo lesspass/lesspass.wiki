@@ -4,8 +4,6 @@ Feel free to contribute, fix and improve the wiki.
 
 [FAQ](FAQ)
 
-[Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
-
 ## Blog posts
 
 [How does it work?](How-does-it-work%3F)
@@ -18,3 +16,9 @@ Feel free to contribute, fix and improve the wiki.
 |:---|:---|
 | `cvCVns` as template by default (`c`onsonms, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
 | Compromised Android device are vulnerable to generator password sniffing because a device’s clipboard is a publicly available storage that can be accessed from any app |[Issue 157](https://github.com/lesspass/lesspass/issues/157)|
+
+## Technical links
+
+[Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
+
+[Generated password info](Generated-password-info)
