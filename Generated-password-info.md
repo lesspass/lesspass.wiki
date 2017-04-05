@@ -14,7 +14,7 @@
 
 Due to a limit fixed by the webcrypto used by the browser, the digest is sha256 and the keylen is equal to 32.
 
-## Default Option Password
+## Default Password Profile
 
 ```
 defaultPasswordProfile = {
