@@ -67,3 +67,11 @@ A password profile looks like this:
         "created": "2016-11-10T10:57:25.147095Z",
         "modified": "2017-02-08T12:42:34.880316Z"
     }
+
+## What's the ROADMAP?
+
+Édouard Lopez and Guillaume Vincent, the two creators of LessPass, are working on a product: LessPass Move. It will help the users to migrate from LessPass v1 to LessPass v2 or to change their master password.<br>
+That's the new priority project for the moment.
+
+After the release of LessPass Move, LessPass will finally drop the version 1.<br>
+3/4 months after that, the two creators of LessPass will think about the future of LessPass, maybe having scrypt as a security option (and other thing that want the community).
