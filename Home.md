@@ -22,3 +22,5 @@ Feel free to contribute, fix and improve the wiki.
 [Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
 
 [Generated password info](Generated-password-info)
+
+[Save my Password Profiles from https://lesspass.com](curl-password-profiles)
