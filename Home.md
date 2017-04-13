@@ -1,5 +1,7 @@
 Welcome to the lesspass wiki!
 
+## FAQ
+
 [FAQ](FAQ)
 
 ## Blog posts
