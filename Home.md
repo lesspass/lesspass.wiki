@@ -2,7 +2,14 @@ Welcome to the lesspass wiki!
 
 ## FAQ
 
-[FAQ](FAQ)
+ * [How does this compare with KeePass?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-this-compare-with-keepass)
+ * [Why no Desktop App?](https://github.com/lesspass/lesspass/wiki/FAQ#why-no-desktop-app)
+ * [Why there is no auto-fill feature in the web extension?](https://github.com/lesspass/lesspass/wiki/FAQ#why-there-is-no-auto-fill-feature-in-the-web-extension)
+ * [You should never save your master password](https://github.com/lesspass/lesspass/wiki/FAQ#you-should-never-save-your-master-password)
+ * [How much does LessPass cost per year?](https://github.com/lesspass/lesspass/wiki/FAQ#how-much-does-lesspass-cost-per-year)
+ * [Does lesspass use a hosted database?](https://github.com/lesspass/lesspass/wiki/FAQ#does-lesspass-use-a-hosted-database)
+ * [What information are saved in LessPass Database?](https://github.com/lesspass/lesspass/wiki/FAQ#what-information-are-saved-in-lesspass-database)
+ * [What's the ROADMAP?](https://github.com/lesspass/lesspass/wiki/FAQ#whats-the-roadmap)
 
 ## Security issues
 
@@ -13,8 +20,6 @@ Welcome to the lesspass wiki!
 
 ## Technical links
 
-[Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
-
-[Generated password info](Generated-password-info)
-
-[Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
+ * [Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
+ * [Generated password info](Generated-password-info)
+ * [Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
