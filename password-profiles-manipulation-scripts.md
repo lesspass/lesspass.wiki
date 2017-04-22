@@ -4,7 +4,9 @@ Here a python script using lib [requests](python-requests.org) to save password 
 
 1. install python `requests`
 
-    python -m pip install requests
+```
+python -m pip install requests
+```
 
 2. write and edit this script in `migration.py` file and run `python migration.py`
 
