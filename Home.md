@@ -17,4 +17,4 @@ Welcome to the lesspass wiki!
 
 [Generated password info](Generated-password-info)
 
-[Save my Password Profiles from https://lesspass.com](curl-password-profiles)
+[Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
