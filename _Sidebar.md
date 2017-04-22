@@ -1,0 +1,1 @@
+# [FAQ](https://github.com/lesspass/lesspass/wiki/FAQ)
