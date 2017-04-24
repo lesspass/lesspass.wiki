@@ -9,6 +9,7 @@ Welcome to the lesspass wiki!
  * [How much does LessPass cost per year?](https://github.com/lesspass/lesspass/wiki/FAQ#how-much-does-lesspass-cost-per-year)
  * [Does lesspass use a hosted database?](https://github.com/lesspass/lesspass/wiki/FAQ#does-lesspass-use-a-hosted-database)
  * [What information are saved in LessPass Database?](https://github.com/lesspass/lesspass/wiki/FAQ#what-information-are-saved-in-lesspass-database)
+ * [How does the local storage work?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-the-local-storage-work)
  * [What's the ROADMAP?](https://github.com/lesspass/lesspass/wiki/FAQ#whats-the-roadmap)
 
 ## Security issues
