@@ -80,7 +80,7 @@ Data stored in localStorage has no expiration time, even if you close your brows
 
 See [When is localStorage cleared?](http://stackoverflow.com/a/37105645/866886) to clean local storage
 
-## What's the ROADMAP?
+## Roadmap
 
 Édouard Lopez and Guillaume Vincent, the two creators of LessPass, are working on a product: LessPass Move. It will help the users to migrate from LessPass v1 to LessPass v2 or to change their master password.
 
