@@ -13,8 +13,8 @@ Welcome to the lesspass wiki!
 
 ## Roadmap
 
- * LessPass Move (Tool to help the users to migrate from LessPass v1 to LessPass v2 or to change their master password)
- * Drop version 1
+ * LessPass Move: a tool to help the users to change their master password
+ * Drop LessPass version 1
  * [RMLL](https://2017.rmll.info/) Rencontres Mondiales Logiciel Libre
 
 ## Security issues
