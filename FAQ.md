@@ -78,7 +78,7 @@ Default configuration of LessPass can be saved locally.
 Local storage is only here to improve user experience.
 Data stored in localStorage has no expiration time, even if you close your browser, data stay in local.
 
-See [http://stackoverflow.com/a/37105645/866886](http://stackoverflow.com/a/37105645/866886) to clean local storage
+See [When is localStorage cleared?](http://stackoverflow.com/a/37105645/866886) to clean local storage
 
 ## What's the ROADMAP?
 
