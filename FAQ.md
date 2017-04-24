@@ -71,18 +71,21 @@ A password profile looks like this:
         "modified": "2017-02-08T12:42:34.880316Z"
     }
 
-## How does the localStorage work?
+## How does the local storage work?
 
-Default configuration of LessPass can be saved locally.<br>
-Local storage is only here to improve user experience, and we try hard not to save to much information.<br>
-Data stored in localStorage has no expiration time, even if you close your browser, the localSotrage is not cleaned.
+Default configuration of LessPass can be saved locally.
 
-To remove it, see http://stackoverflow.com/a/37105645/866886 else try to uncheck these options.
+Local storage is only here to improve user experience.
+Data stored in localStorage has no expiration time, even if you close your browser, data stay in local.
+
+See [http://stackoverflow.com/a/37105645/866886](http://stackoverflow.com/a/37105645/866886) to clean local storage
 
 ## What's the ROADMAP?
 
-Édouard Lopez and Guillaume Vincent, the two creators of LessPass, are working on a product: LessPass Move. It will help the users to migrate from LessPass v1 to LessPass v2 or to change their master password.<br>
+Édouard Lopez and Guillaume Vincent, the two creators of LessPass, are working on a product: LessPass Move. It will help the users to migrate from LessPass v1 to LessPass v2 or to change their master password.
+
 That's the new priority project for the moment.
 
-After the release of LessPass Move, LessPass will finally drop the version 1.<br>
+After the release of LessPass Move, LessPass will finally drop the version 1.
+
 3/4 months after that, the two creators of LessPass will think about the future of LessPass, maybe having scrypt as a security option (and other thing that want the community).
