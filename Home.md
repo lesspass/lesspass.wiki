@@ -10,7 +10,14 @@ Welcome to the lesspass wiki!
  * [Does lesspass use a hosted database?](https://github.com/lesspass/lesspass/wiki/FAQ#does-lesspass-use-a-hosted-database)
  * [What information are saved in LessPass Database?](https://github.com/lesspass/lesspass/wiki/FAQ#what-information-are-saved-in-lesspass-database)
  * [How does the local storage work?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-the-local-storage-work)
- * [What's the ROADMAP?](https://github.com/lesspass/lesspass/wiki/FAQ#whats-the-roadmap)
+
+## Roadmap
+
+## Roadmap
+
+ * LessPass Move (Tool to help the users to migrate from LessPass v1 to LessPass v2 or to change their master password)
+ * Drop version 1
+ * [RMLL](https://2017.rmll.info/) Rencontres Mondiales Logiciel Libre
 
 ## Security issues
 
