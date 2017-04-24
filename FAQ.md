@@ -7,6 +7,7 @@ store password in an encrypted vault | compute a unique password for every site 
 | "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
 
 ## Why no Desktop App?
+
 There is a desktop application built with electron. You can build it from the [repository](https://github.com/lesspass/desktop). 
 
 But we removed the download from the site due to the low number of downloads relative to the **cost to maintain**/host it.
@@ -41,6 +42,7 @@ This will replace your master password into a LessPass generated password with d
 To operate properly LessPass costs us $200/year. For you the service is free.
 
 ## Does lesspass use a hosted database?
+
 You can use LessPass offline without any database.
 But we all know sites with stupid password rules. For example, my bank only allows numbers. I don't want to remember those options (=no letters, no symbols, length of 8, etc) 
 
@@ -48,6 +50,7 @@ So we created a "connected" version to help users to memorize complex password p
 
 
 ## What information are saved in LessPass Database?
+
 We save your email and password.
 We save your password profiles when you click the save button.
 
@@ -67,6 +70,14 @@ A password profile looks like this:
         "created": "2016-11-10T10:57:25.147095Z",
         "modified": "2017-02-08T12:42:34.880316Z"
     }
+
+## How does the localStorage work?
+
+Default configuration of LessPass can be saved locally.<br>
+Local storage is only here to improve user experience, and we try hard not to save to much information.<br>
+Data stored in localStorage has no expiration time, even if you close your browser, the localSotrage is not cleaned.
+
+To remove it, see http://stackoverflow.com/a/37105645/866886 else try to uncheck these options.
 
 ## What's the ROADMAP?
 
