@@ -21,7 +21,7 @@ Welcome to the lesspass wiki!
 
 |summary|link|
 |:---|:---|
-| `cvCVns` as template by default (`c`onsonms, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
+| `cvCVns` as template by default (`c`onsonants, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
 | Compromised Android device are vulnerable to generator password sniffing because a device’s clipboard is a publicly available storage that can be accessed from any app |[Issue 157](https://github.com/lesspass/lesspass/issues/157)|
 
 ## Technical links
