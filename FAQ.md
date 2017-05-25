@@ -29,7 +29,7 @@ If you create an account on LessPass Database to save your profiles, don't use y
 
 To prevent users from doing this mistake, we added a new feature on the login form:
 
-![screen shot 2017-05-20 at 12 40 35](https://cloud.githubusercontent.com/assets/943762/26275111/95aea9c4-3d59-11e7-86b8-610e02438547.png)
+![encrypt_my_master_password](http://i.imgur.com/jwVooSs.png)
 
 This will replace your master password into a LessPass generated password with default password profile.
 
