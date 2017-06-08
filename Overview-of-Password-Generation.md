@@ -8,7 +8,8 @@
 * Used character sets are concatenated as USED_SETS where its length is USED_LEN
 * BIG_NUMBER is divided by USED_LEN with remainder R and quotient Q. Rth character of USED_SETS is concatenated to the Password string. BIG_NUMBER is set to Q.
 * The above is repeated until Password has Length - USED_NUMBER characters.
-*
+* for each used character set, BIG_NUMBER is divided by the set's length with remainder R and quotient Q, Rth character of the set is concatenated to the TO_BE_ADDED string and BIG_NUMBER is set to Q.
+* for each character in TO_BE_ADDED, BIG_NUMBER is divided by the current Password length with remainder R and quotient Q, the character is inserted at Rth position in the Password and BIG_NUMBER is set to Q.
 
 
 
