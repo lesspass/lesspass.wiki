@@ -38,7 +38,7 @@ the new quotient is used again to get the second letter
 consume entropy until we reach expected password length minus number of rules.
 
 
-    partial_generated_password = first_char + second_char
+    partial_generated_password = first_char + second_char + ...
  
  
 ### get one char per rule
