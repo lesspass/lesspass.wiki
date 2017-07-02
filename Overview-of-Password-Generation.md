@@ -59,7 +59,7 @@ We want to ensure generated password contains at least one char in every rules.
 insert randomly `one_char_per_rule` into `partial_generated_password`. For every char in `one_char_per_rule`, do the long division between last quotient and generated password length. Use remainder as a position for char's insertion.
 
 
-    quotient_n2 /  generated_password.length = quotient_n3 + remainder_n3
+    quotient_n2 /  partial_generated_password.length = quotient_n3 + remainder_n3
     new_generated_password = partial_generated_password[0:remainder_n3] + one_char_per_rule[0] + partial_generated_password[remainder_n3:]
     
     quotient_n3 / new_generated_password.length = quotient_n4 + remainder_n4
