@@ -127,7 +127,7 @@ one char per rule
     3
     charsToAdd: mO3
     
-insertStringPseudoRandomly `mO3` in `lfK6bUhqrGODR`
+insert string pseudo randomly `mO3` in `lfK6bUhqrGODR`
 
     1.1975630628246246e+48 \ 13 = 9.212023560189422e+46 + 5
     lfK6b + m + mUhqrGODR
