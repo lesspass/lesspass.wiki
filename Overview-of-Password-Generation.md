@@ -130,10 +130,10 @@ one char per rule
 insert string pseudo randomly `mO3` in `lfK6bUhqrGODR`
 
     1.1975630628246246e+48 \ 13 = 9.212023560189422e+46 + 5
-    lfK6b + m + mUhqrGODR
+    lfK6b + m + UhqrGODR
     9.212023560189422e+46 \ 14 = 6.58001682870673e+45 + 0
-    O + OlfK6bmUhqrGODR
+    O + lfK6bmUhqrGODR
     6.58001682870673e+45 \ 15 = 4.386677885804486e+44 + 5
-    OlfK6 + 3 + 3bmUhqrGODR
+    OlfK6 + 3 + bmUhqrGODR
     
 generated password: `OlfK63bmUhqrGODR`
