@@ -35,11 +35,10 @@ This will replace your master password into a LessPass generated password with d
 
 ## How much does LessPass cost per year?
 
- * servers and backups on Vultr : $180
+ * servers and backups on Vultr : $200
  * domain name on Gandi: $15
- * SSL certificate on Comodo: 5$ 
 
-To operate properly LessPass costs us $200/year. For you the service is free.
+To operate properly LessPass costs us $215/year. For you the service is free.
 
 ## Does lesspass use a hosted database?
 
