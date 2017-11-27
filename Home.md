@@ -14,9 +14,9 @@ Welcome to the lesspass wiki!
 
 ## Roadmap
 
- * LessPass Move: a tool to help the users to change their master password
- * Drop LessPass version 1
- * [RMLL](https://2017.rmll.info/) Rencontres Mondiales Logiciel Libre
+ * Redesign
+ * New mobile application
+ * local encryption
 
 ## Security issues
 
