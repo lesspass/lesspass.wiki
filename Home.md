@@ -12,12 +12,6 @@ Welcome to the lesspass wiki!
  * [How does the local storage work?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-the-local-storage-work)
  * [What is the keyboard shortcut to open the pop-in?](https://github.com/lesspass/lesspass/wiki/FAQ#what-is-the-keyboard-shortcut-to-open-the-pop-in)
 
-## Roadmap
-
- * Redesign
- * New mobile application
- * local encryption
-
 ## Security issues
 
 |summary|link|
