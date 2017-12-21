@@ -1,3 +1,9 @@
+### Core Principle
+
+> We designed lesspass to provide privacy-by-default and we aim to store as little information as required.
+
+### Private vs. connected mode
+
 ![private versus connected mode](https://cloud.githubusercontent.com/assets/1212392/20101576/e4ae0648-a5c2-11e6-92a2-ef2614888730.jpg)
 
 
