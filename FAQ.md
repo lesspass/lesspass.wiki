@@ -16,7 +16,7 @@ But we removed the download from the site due to the low number of downloads rel
 
 We remove auto-fill generated password for the following reasons:
 
- * auto-fill generated password came with breaches (see last [LastPass breach](https://news.ycombinator.com/item?id=12171547)) ;
+ * auto-fill generated password came with breaches (see last [LastPass breach](https://news.ycombinator.com/item?id=12171547), [Advertisers capturing your data](https://twitter.com/sawaba/status/947459948329472000)) ;
  * require to inject a script on every page, even if you don't open the extension, to get the auto-fill. We don't want that.
 
 So we remove the feature.
