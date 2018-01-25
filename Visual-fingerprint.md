@@ -1,6 +1,6 @@
 ### Feature
 
-> _**Visual fingerprint**_ is here to help **detect and correct typos** on the master password.
+> **Visual fingerprint** (or _visual checksum_) is here to help **detect and correct typos** on the master password.
 
 You can find the history of this UI element in [icon fingerprint - Helping hash depend on Master Password only](https://github.com/lesspass/lesspass/issues/10).
 
