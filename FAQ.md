@@ -79,6 +79,6 @@ Data stored in localStorage has no expiration time, even if you close your brows
 
 See [When is localStorage cleared?](http://stackoverflow.com/a/37105645/866886) to clean local storage
 
-## What is the keyboard shortcut to open the pop-in?
+## What is the keyboard shortcut to open the web extension pop up?
 
 Yep, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.
