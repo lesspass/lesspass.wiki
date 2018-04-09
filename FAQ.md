@@ -81,4 +81,4 @@ See [When is localStorage cleared?](http://stackoverflow.com/a/37105645/866886) 
 
 ## What is the keyboard shortcut to open the web extension pop up?
 
-Yep, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.
