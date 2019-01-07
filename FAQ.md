@@ -8,9 +8,10 @@ store password in an encrypted vault | compute a unique password for every site 
 
 ## Why no Desktop App?
 
-There is a desktop application built with electron. You can build it from the [repository](https://github.com/lesspass/desktop). 
+There ~is~ was a desktop application built with electron. 
 
-But we removed the download from the site due to the low number of downloads relative to the **cost to maintain**/host it.
+Due to the low number of downloads and the lack of time to maintain the code. However, you can get the source code from the commit 
+[/desktop@495e8b3](https://github.com/lesspass/lesspass/tree/495e8b3323cb3a7f24dce03e4d01158affa8ccf7/desktop)
 
 ## Why there is no auto-fill feature in the web extension?
 
