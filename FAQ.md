@@ -1,3 +1,7 @@
+## What does the counter do?
+
+The counter change the generated password without changing your master password. 
+
 ## How does this compare with KeePass?
 
 | Keepass | LessPass |
