@@ -2,6 +2,7 @@ Welcome to the lesspass wiki!
 
 ## FAQ
 
+ * [What does the counter do?](https://github.com/lesspass/lesspass/wiki/FAQ#what-does-the-counter-do)
  * [How does this compare with KeePass?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-this-compare-with-keepass)
  * [Why no Desktop App?](https://github.com/lesspass/lesspass/wiki/FAQ#why-no-desktop-app)
  * [Why there is no auto-fill feature in the web extension?](https://github.com/lesspass/lesspass/wiki/FAQ#why-there-is-no-auto-fill-feature-in-the-web-extension)
