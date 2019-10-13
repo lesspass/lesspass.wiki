@@ -1,66 +1,39 @@
+## How does LessPass compare with other solutions?
+
+| Cloud-based password managers | LessPass |
+| ---- | ---- |
+| All accounts/passwords are stored on a 3rd party, often closed-source server | No passwords are ever stored anywhere
+
+| KeePass | LessPass |
+| ---- | ---- |
+Store accounts/passwords in a database encrypted with your master password | Compute a unique password for every account based on your master password; your generated password is never saved
+| Need to sync databases and changes between devices | Only need to know master password, and any non-default generation settings
+| Database can be stolen and brute-forced offline, passwords are not individually encrypted so whole database is vulnerable | Would have to brute-force websites to guess master passwords, most sites log and mitigate this (reCAPTCHA, blocking multiple attempts, etc)
+| Most KeePass clients are very large, and there are many forks | A web app, a Firefox and Chrome extension, as well as a CLI tool; compact and fast
+
 ## What does the counter do?
 
-The counter change the generated password without changing your master password. 
+The counter changes the generated password without changing your master password. For example, if your generated password is compromised, you can easily generate a new one by incrementing the counter without needing to change any other information.
 
-## How does this compare with KeePass?
+## Does LessPass use a hosted database?
 
-| Keepass | LessPass |
-| ---- | ---- |
-store password in an encrypted vault | compute a unique password for every site based on a unique information you know
-| While this is great, you need a way to sync your vault between all your devices | No need to sync your passwords.
-| "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
+By default, LessPass runs offline without any database. It is designed so that complex, high-entropy passwords can be generated from few inputs, so you can have a safe, hard-to-guess password without having to remember it.
 
-## Why no Desktop App?
+But we all know sites with stupid password rules. For example, some banks only allows numbers. I don't want to remember those options (e.g. no letters, no symbols, length of 8, etc).
 
-There ~is~ was a desktop application built with electron. 
+So we created LessPass Database to help users keep track of complex password profiles.
 
-Due to the low number of downloads and the lack of time to maintain the code. However, you can get the source code from the commit 
-[/desktop@495e8b3](https://github.com/lesspass/lesspass/tree/495e8b3323cb3a7f24dce03e4d01158affa8ccf7/desktop)
+## What information is saved in LessPass Database?
 
-## Why there is no auto-fill feature in the web extension?
+We save your email and account password. **Do not use your master password as your Database password.** To prevent users from making this mistake, we added a new feature on the login form:
 
-We remove auto-fill generated password for the following reasons:
+![Image of LessPass login form with "Encrypt my master password" link](http://i.imgur.com/jwVooSs.png)
 
- * auto-fill generated password came with breaches (see last [LastPass breach](https://news.ycombinator.com/item?id=12171547), [Advertisers capturing your data](https://twitter.com/sawaba/status/947459948329472000)) ;
- * require to inject a script on every page, even if you don't open the extension, to get the auto-fill. We don't want that.
+This will replace your Database password with a LessPass generated password with default password profile.
 
-So we remove the feature.
+We also save your password profiles when you click the save button. A password profile looks like this:
 
-## You should never save your master password
-
-Even encrypted on a database, passwords got stolen, so do databases. 
-
-If you create an account on LessPass Database to save your profiles, don't use your master password! Instead use a LessPass generated password.
-
-To prevent users from doing this mistake, we added a new feature on the login form:
-
-![encrypt_my_master_password](http://i.imgur.com/jwVooSs.png)
-
-This will replace your master password into a LessPass generated password with default password profile.
-
-## How much does LessPass cost per year?
-
- * servers and backups on Vultr : $200
- * domain name on Gandi: $15
-
-To operate properly LessPass costs us $215/year. For you the service is free.
-
-## Does lesspass use a hosted database?
-
-You can use LessPass offline without any database.
-But we all know sites with stupid password rules. For example, my bank only allows numbers. I don't want to remember those options (=no letters, no symbols, length of 8, etc) 
-
-So we created a "connected" version to help users to memorize complex password profiles.
-
-
-## What information are saved in LessPass Database?
-
-We save your email and password.
-We save your password profiles when you click the save button.
-
-A password profile looks like this:
-
-     {
+    {
         "id": "01af05117-429f-953e-zz2f-1a1125471d179",
         "login": "contact@lesspass.com",
         "site": "example.org",
@@ -75,15 +48,39 @@ A password profile looks like this:
         "modified": "2017-02-08T12:42:34.880316Z"
     }
 
+Even encrypted in a database, we still see [accounts and their passwords compromised](https://haveibeenpwned.com/PwnedWebsites). Your master password and account passwords are *never* saved, so even in the event of a data breach, your accounts will remain protected. The only information an attacker would have is some of the metadata used to generate your password; without your master password, this information is not very useful, and your password will likely still be difficult to guess.
+
+## Can I host my own database?
+
+If you don't want to use our database, you can [deploy your own Docker container](https://github.com/lesspass/lesspass/tree/master/containers). You will need to build the container yourself.
+
 ## How does the local storage work?
 
-Default configuration of LessPass can be saved locally.
+When using the website to generate passwords, the default configuration of LessPass can be saved locally. Data stored in `localStorage` has no expiration time, even if you close your browser.
 
-Local storage is only here to improve user experience.
-Data stored in localStorage has no expiration time, even if you close your browser, data stay in local.
+See [*When is localStorage cleared?*](http://stackoverflow.com/a/37105645/866886) on StackOverflow for how to clean local storage.
 
-See [When is localStorage cleared?](http://stackoverflow.com/a/37105645/866886) to clean local storage
-
-## What is the keyboard shortcut to open the web extension pop up?
+## What is the keyboard shortcut to open the browser extension?
 
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.
+
+## Why no desktop app?
+
+There ~is~ was a desktop application built with Electron, but due to the low number of downloads and the lack of time to maintain the code, support for it was dropped. However, you can get the old source code from the commit 
+[/desktop@495e8b3](https://github.com/lesspass/lesspass/tree/495e8b3323cb3a7f24dce03e4d01158affa8ccf7/desktop)
+
+## Why there is no auto-fill feature in the browser extensions?
+
+We removed auto-filling for generated passwords for the following reasons:
+
+ * Auto-filling password extensions widen the potential attack surface. See [LastPass breach](https://news.ycombinator.com/item?id=12171547), [advertisers capturing your data](https://twitter.com/sawaba/status/947459948329472000)
+ * It is required to inject a script on every page due to WebExtension restrictions—even if you don't open or activate LastPass—to get the auto-fill to work. We don't want that.
+
+## How much does LessPass cost per year?
+
+ * Servers and backups on Vultr: $200
+ * Domain name on Gandi: $15
+
+To operate properly LessPass costs us $215/year. For you the service is free.
+
+If you like what we do and want to support the project, consider [backing us on Open Collective](https://opencollective.com/lesspass). More information is available [here](https://github.com/lesspass/lesspass/blob/master/CONTRIBUTING.md).
