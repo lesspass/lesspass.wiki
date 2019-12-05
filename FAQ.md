@@ -84,3 +84,9 @@ We removed auto-filling for generated passwords for the following reasons:
 To operate properly LessPass costs us $215/year. For you the service is free.
 
 If you like what we do and want to support the project, consider [backing us on Open Collective](https://opencollective.com/lesspass). More information is available [here](https://github.com/lesspass/lesspass/blob/master/CONTRIBUTING.md).
+
+## How to install LessPass on Opera Web Browser?
+
+There is currently no dedicated add-on to Opera (see issue [#496](https://github.com/lesspass/lesspass/issues/496)).
+
+However, the add-on from _Chrome Web Store_ can be installed by installing first the Opera's official adapter https://addons.opera.com/en/extensions/details/install-chrome-extensions/.
