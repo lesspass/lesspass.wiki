@@ -12,6 +12,7 @@ Welcome to the LessPass wiki! For an overview of LessPass, please see the [READM
  * [Why no desktop app?](FAQ#why-no-desktop-app)
  * [Why there is no auto-fill feature in the browser extension?](FAQ#why-there-is-no-auto-fill-feature-in-the-browser-extensions)
  * [How much does LessPass cost per year?](FAQ#how-much-does-lesspass-cost-per-year)
+ * [How to install LessPass on Opera Web Browser?](FAQ#how-to-install-lesspass-on-opera-web-browser)
 
 ## Technical links
 
