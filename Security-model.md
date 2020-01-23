@@ -13,3 +13,9 @@ Unfortunately, due to how lesspass works, it's not possible to change your maste
 If a master password is weak (not enough entropy, attacker with supercalculator...) then bruteforcing the master password allows to derive all the other passwords. In order to bruteforce your master password, an attacker should have obtained a previously generated password, either by phishing or by data leak.
 
 **This is why we recommend a master password of at least 20 characters, with letters, symbols, numbers. This is the only password you have to memorize, make it rock solid.**
+
+## What are the security implication of generating passwords rather than storing them?
+
+Storing password in a password manager means that the password database can be stolen and brute-forced offline. On the other hand, generating password means that if your your master password is compromised (bruteforcing, keylogging) all your passwords can be remotely generated.
+
+The arbitrage you have to made is thus: **Do you prefer to secure your password database, or to secure your master key?**
