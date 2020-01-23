@@ -1,5 +1,17 @@
 Welcome to the LessPass wiki! For an overview of LessPass, please see the [README](https://github.com/lesspass/lesspass/blob/master/README.md).
 
+## Security
+
+ * [Security model](Security-model)
+
+### Security issues
+
+| Summary | Link |
+| ---- | ---- |
+| `cvCVns` as template by default (`c`onsonants, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
+| Compromised Android devices are vulnerable to generator password sniffing because a device’s clipboard is a publicly available storage that can be accessed from any app | [Issue 157](https://github.com/lesspass/lesspass/issues/157)|
+
+
 ## FAQ
 
  * [How does LessPass compare with other solutions?](FAQ#how-does-lesspass-compare-with-other-solutions)
@@ -20,12 +32,3 @@ Welcome to the LessPass wiki! For an overview of LessPass, please see the [READM
  * [Generated password info](Generated-password-info)
  * [Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
  * [Overview of Password Generation](Overview-of-Password-Generation)
- * [Security model](Security-model)
-
-## Security issues
-
-| Summary | Link |
-| ---- | ---- |
-| `cvCVns` as template by default (`c`onsonants, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
-| Compromised Android devices are vulnerable to generator password sniffing because a device’s clipboard is a publicly available storage that can be accessed from any app | [Issue 157](https://github.com/lesspass/lesspass/issues/157)|
-
