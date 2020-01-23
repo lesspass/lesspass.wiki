@@ -18,4 +18,4 @@ If a master password is weak (not enough entropy, attacker with supercalculator.
 
 Storing password in a password manager means that the password database can be stolen and brute-forced offline. On the other hand, generating password means that if your your master password is compromised (bruteforcing, keylogging) all your passwords can be remotely generated.
 
-The arbitrage you have to made is thus: **Do you prefer to secure your password database, or to secure your master key?**
+The arbitrage you have to make is thus: **Do you prefer to secure your password database, or to secure your master password?**
