@@ -38,3 +38,17 @@ Certain specific exception are made to guarantee 4 above:
 3. :warning: The same thing for combinations of two things above.
    * Example: password for (site=example.com/bob, login=stevens, counter=17) is the same as password for (site=example.com/, login=bobstevens1, counter=1)
    * Example: password for (site=example.com2, login is empty, counter=1) is the same as password for (site=example.com, login is empty, counter=33)
+
+## Test suite
+
+Every implementation shall use at least this set of test cases to confirm proper functioning.
+
+**Test case 1**
+
+* Master password: `tHis is a g00d! password`
+* Site: `lesspass.com`
+* Login: `♥`
+* Character sets: {`uppercase`,  `lowercase` , `digits` , `symbols`}
+* Length: 16
+* Counter: 1
+* OUTPUT: `%Df0*@\A3o2d~],.`
