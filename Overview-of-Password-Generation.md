@@ -1,3 +1,7 @@
+NOTE: please consider merging this into https://github.com/lesspass/lesspass/wiki/Password-Generation-Specification
+
+
+
 ### calc entropy in hex
 
 
