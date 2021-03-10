@@ -20,6 +20,25 @@ The delay you have before getting a new set of icons is due to the _randomness_ 
 
 Revealing the Master password when you click the fingerprint is a feature not a bug. When you have a long passphrase edit it is faster than re-typing the whole thing.
 
+## :bomb: Security concern
+
+There are 45 potential emojis and 3 are chosen. This makes a space of up to 16.4 bits.
+
+If the visual fingerprint is exposed (possibly during screen recording) this will expose over 16 bits of your entropy from your master password.
+
+Furthermore, if you are entering your password interactively (e.g. typing) and you take longer than the debounce (currently 0.5 seconds) to type it then you will have exposed over 16 bits of entropy on the reduced amount of your password in addition to the 16 bits at the end. (This is 32 bits of entropy leaked per second.)
+
+To illustrate, if
+
+* if your password was 12 words long and using the same type of password used for a Bitcoin wallet (total entropy 132 bits)
+* an attacker watched you with on screen recording
+* the attacker used a commercially available BITMAIN AntMiner S17e (64Th/s) machine (divided by 1 iterations [not using PBKDF2] is 2^45 guesses per second)
+* you type less than 4 words per second (4 words in BIP-39 is 44 bits of entropy)
+
+then your attacker can crack your master password in realtime. 
+
+**Fun fact: if you type at less than 3 words per second, then the attacker can crack your password and take all your cryptocurrency before you finish typing your master password.**
+
 ## Emoji selection
 
 (THIS SECTION IS NOT SPECIFIED YET.)
