@@ -33,7 +33,7 @@ To illustrate, if
 * if your password was 12 words long and using the same type of password used for a Bitcoin wallet (total entropy 132 bits)
 * an attacker watched you with on screen recording
 * the attacker used a commercially available BITMAIN AntMiner S17e (64Th/s) machine (divided by 1 iterations [not using PBKDF2] is 2^45 guesses per second)
-* you type less than 4 words per second (4 words in BIP-39 is 44 bits of entropy)
+* you type less than 2 words per second (2 words in BIP-39 is 22 bits of entropy)
 
 then your attacker can crack your master password in realtime. 
 
