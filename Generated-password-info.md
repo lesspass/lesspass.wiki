@@ -1,5 +1,3 @@
-NOTE: please consider merging this into https://github.com/lesspass/lesspass/wiki/Password-Generation-Specification
-
 
 ## Options limits
 
