@@ -4,12 +4,12 @@ Welcome to the LessPass wiki! For an overview of LessPass, please see the [READM
 
  * [Security model](Security-model)
 
-### Security issues
+### Known issues
+ * [Fingerprint threat](Visual-Fingerprint)
+ * [Compromised Android devices are vulnerable to generator password sniffing](https://github.com/lesspass/lesspass/issues/157)
 
-| Summary | Link |
-| ---- | ---- |
-| `cvCVns` as template by default (`c`onsonants, `v`owels, etc.) increase the bruteforceability of the master password (⚠️ LessPass version 1 is deprecated) | [Issue 88](https://github.com/lesspass/lesspass/issues/88)  |
-| Compromised Android devices are vulnerable to generator password sniffing because a device’s clipboard is a publicly available storage that can be accessed from any app | [Issue 157](https://github.com/lesspass/lesspass/issues/157)|
+### Old issues
+* [LessPass version 1 password template increase the bruteforceability of the master password](https://github.com/lesspass/lesspass/issues/88) 
 
 
 ## FAQ
