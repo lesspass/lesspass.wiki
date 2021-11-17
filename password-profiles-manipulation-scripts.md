@@ -1,17 +1,22 @@
+# Save Profiles
 
-## Here a python script using lib [requests](python-requests.org) and LessPass to save password profiles in a json file:
+> A python script using lib [requests](python-requests.org) and LessPass to save password profiles in a `json file
 
-1. install python `requests` and `lesspass`
+## Requirements
 
-```
+Install python `requests` and `lesspass`:
+
+```sh
 python3 -m venv /tmp/venv
 source /tmp/venv/bin/activate
 python3 -m pip install requests lesspass
 ```
 
-2. create `save_profile.py` file with following content
+## Script
 
-```
+Create `save_profile.py` file with following content
+
+```python
 import os
 import sys
 import getpass
@@ -53,4 +58,8 @@ with open("profiles.json", "w") as f:
 print("password profiles saved in profiles.json")
 ```
 
-3. Run the script `/tmp/venv/bin/python3 save_profile.py`
+## Usage
+
+Run the script 
+
+    /tmp/venv/bin/python3 save_profile.py
