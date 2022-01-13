@@ -64,6 +64,12 @@ See [*When is localStorage cleared?*](http://stackoverflow.com/a/37105645/866886
 
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>.
 
+## How do I edit the keyboard shortcut to open the browser extension?
+
+On Firefox, change the keyboard shortcut on the Addons page by typing as URL: [about:addons](about:addons)
+
+On Chrome-based browser, change the keyboard shortcut on the Extension Shortcuts page by typing as URL: [chrome://extensions/shortcuts](chrome://extensions/shortcuts)
+
 ## Why no desktop app?
 
 There ~is~ was a desktop application built with Electron, but due to the low number of downloads and the lack of time to maintain the code, support for it was dropped. However, you can get the old source code from the commit 
