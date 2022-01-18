@@ -1,4 +1,4 @@
-Lesspass uses an innovative password storage/generation solution. Trade offs have been made between usability and security [to provide the best experience](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4#.vbgschksh). Here is an overview of the risks and mitigations in place.
+LessPass uses an innovative password storage/generation solution. Trade offs have been made between usability and security [to provide the best experience](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4#.vbgschksh). Here is an overview of the risks and mitigations in place.
 
 ## I need to update an individual password
 
