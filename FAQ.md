@@ -86,8 +86,9 @@ We removed auto-filling for generated passwords for the following reasons:
 
  * Servers and backups on Vultr: $200
  * Domain name on Gandi: $15
+ * Apple Developer program: $100
 
-To operate properly LessPass costs us $215/year. For you the service is free.
+To operate properly LessPass costs us $315/year. For you the service is free.
 
 If you like what we do and want to support the project, consider [backing us on Open Collective](https://opencollective.com/lesspass). More information is available [here](https://github.com/lesspass/lesspass/blob/master/CONTRIBUTING.md).
 
