@@ -32,3 +32,9 @@ Welcome to the LessPass wiki! For an overview of LessPass, please see the [READM
  * [Generated password info](Generated-password-info)
  * [Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
  * [Overview of Password Generation](Overview-of-Password-Generation)
+
+## Other LessPass implementations
+
+There are other implementations of LessPass made by third parties in different languages. [You can see the list on this page](Third-party-implementations-of-LessPass).
+
+Note: These are third party codes belonging to each of their developers. From here we do not give any guarantee about these implementations.
