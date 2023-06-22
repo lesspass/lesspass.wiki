@@ -46,6 +46,6 @@ Note: visual fingerprint is generated when you type the master password. Thus, i
 
 |OS | Terminal app | Multiplexer | Shell | Status | Notes
 | --- | --- | --- | --- | --- | --- 
-| Ubuntu 23.04 | GNOME Terminal `3.48.0` for GNOME 44 | - | `bash 5.2.15`<br/>`zsh 5.9` | ✅ | -
-| Ubuntu 23.04 | Guake `3.9.0` | tmux 3.3a | `fish 3.6.0` | ✅ | -
-| Alpine 3.17_alpha20221110 | Guake `3.9.0` | - | `fish 3.6.0` | ✅ | 
+| Ubuntu 23.04 | GNOME Terminal `3.48.0` for GNOME 44 | - | `bash@5.2.15`<br/>`zsh@5.9` | ✅ | -
+| Ubuntu 23.04 | Guake `3.9.0` | tmux 3.3a | `fish@3.6.0` | ✅ | -
+| Alpine 3.17_alpha20221110 | Guake `3.9.0` | - | `fish@3.6.0` | ✅ | 
