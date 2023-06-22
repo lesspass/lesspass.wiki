@@ -42,9 +42,10 @@ then your attacker can crack your master password in realtime.
 ## CLI
 
 Visual Fingerprint is also supported, but not all configuration works. Below we describe the configuration know to work:
+Note: visual fingerprint is generated when you type the master password. Thus, if you set `LESSPASS_MASTER_PASSWORD` variable, you won't be asked for it your password will be printed directly.
 
 |OS | Terminal app | Multiplexer | Shell | Status | Notes
 | --- | --- | --- | --- | --- | --- 
 | Ubuntu 23.04 | GNOME Terminal `3.48.0` for GNOME 44 | - | `bash` `5.2.15`<br/>`zsh` `5.9` | ✅ | -
-| Ubuntu 23.04 | Guake `3.9.0` | tmux 3.3a | `fish` `3.6.0` | ❌ | work in a Docker with Fish but no tmux
+| Ubuntu 23.04 | Guake `3.9.0` | tmux 3.3a | `fish` `3.6.0` | ✅ | -
 | Alpine 3.17_alpha20221110 | Guake `3.9.0` | - | `fish` `3.6.0` | ✅ | 
