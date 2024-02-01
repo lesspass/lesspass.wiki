@@ -9,6 +9,7 @@
 * [LessPass Client](https://gitlab.com/ogarcia/lesspass-client): In [Rust](https://github.com/topics/rust). Full API client. Allows to get, create, modify and delete password profiles as well as users.
 * [lpacli](https://github.com/ogarcia/lpacli): In [Python](https://github.com/topics/python). Only to get data, does not allow modification of password profiles.
 * [rlpcli](https://gitlab.com/ogarcia/rlpcli): In [Rust](https://github.com/topics/rust). Only to get data, does not allow modification of password profiles.
+* [LessPass Client](https://gitlab.com/ogarcia/lesspass-client): In [Rust](https://github.com/topics/rust). Full API client with password generator.
 
 ## API Servers
 
