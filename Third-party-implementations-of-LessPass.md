@@ -3,6 +3,7 @@
 * [lesspass.rs](https://github.com/71/lesspass.rs): In [Rust](https://github.com/topics/rust).
 * [LessPassGo](https://github.com/tuxlinuxien/lesspassgo): In [Go](https://github.com/topics/go).
 * [LPCLI](https://github.com/monolifed/lpcli): In [C](https://github.com/topics/c) (the repository is archived, but the code is fully functional).
+* [lesspass-cl](https://github.com/echawk/lesspass-cl): In [Common Lisp](https://github.com/topics/common-lisp).
 
 ## API Clients
 
