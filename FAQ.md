@@ -25,11 +25,7 @@ So we created a LessPass Database to help users keep track of complex password p
 
 ## What information is saved in LessPass Database?
 
-We save your email and account password. **Do not use your master password as your Database password.** To prevent users from making this mistake, we added a new feature on the login form:
-
-![Image of LessPass login form with "Encrypt my master password" link](http://i.imgur.com/jwVooSs.png)
-
-This will replace your Database password with a LessPass generated password with default password profile.
+We save your email and account password. **Do not use your master password as your Database password.** To prevent users from making this mistake, your password is encrypted during the login. LessPass Master Password is used to generate a password using LessPass and the default password profile.
 
 We also save your password profiles when you click the save button. A password profile looks like this:
 
@@ -49,10 +45,6 @@ We also save your password profiles when you click the save button. A password p
     }
 
 Even encrypted in a database, we still see [accounts and their passwords compromised](https://haveibeenpwned.com/PwnedWebsites). Your master password and account passwords are *never* saved, so even in the event of a data breach, your accounts will remain protected. The only information an attacker would have is some of the metadata used to generate your password; without your master password, this information is not very useful, and your password will likely still be difficult to guess.
-
-## Can I host my own database?
-
-If you don't want to use our database, you can [deploy your own Docker container](https://github.com/lesspass/lesspass/tree/master/containers). You will need to build the container yourself.
 
 ## How does the local storage work?
 
