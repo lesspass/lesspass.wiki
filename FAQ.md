@@ -15,13 +15,13 @@ Store accounts/passwords in a database encrypted with your master password | Com
 
 The counter changes the generated password without changing your master password. For example, if your generated password is compromised, you can easily generate a new one by incrementing the counter without needing to change any other information.
 
-## Does LessPass use a hosted database?
+## Does LessPass use a hosted server?
 
 By default, LessPass runs offline without any database. It is designed so that complex, high-entropy passwords can be generated from few inputs, so you can have a safe, hard-to-guess password without having to remember it.
 
 But we all know sites with stupid password rules. For example, some banks only allows numbers. I don't want to remember those options (e.g. no letters, no symbols, length of 8, etc).
 
-So we created LessPass Database to help users keep track of complex password profiles.
+So we created a LessPass Database to help users keep track of complex password profiles. It is not possible to register on LessPass Database anymore. [See why](https://blog.lesspass.com/2022-12-29/decommissioning-lesspass-database)
 
 ## What information is saved in LessPass Database?
 
