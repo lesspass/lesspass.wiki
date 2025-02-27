@@ -1,4 +1,4 @@
-## LessPass pure (password generators only)
+## LessPass core (password generators only)
 
 * [lesspass.rs](https://github.com/71/lesspass.rs): In [Rust](https://github.com/topics/rust).
 * [LessPassGo](https://github.com/tuxlinuxien/lesspassgo): In [Go](https://github.com/topics/go).
