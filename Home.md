@@ -28,7 +28,6 @@ Welcome to the LessPass wiki! For an overview of LessPass, please see the [READM
 
 ## Technical links
 
- * [Hosting LessPass behind your own proxy](Hosting-LessPass-behind-your-own-proxy)
  * [Generated password info](Generated-password-info)
  * [Save my Password Profiles from https://lesspass.com](password-profiles-manipulation-scripts)
  * [Overview of Password Generation](Overview-of-Password-Generation)
