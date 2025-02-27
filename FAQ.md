@@ -84,8 +84,8 @@ We removed auto-filling for generated passwords for the following reasons:
 
 ## How much does LessPass cost per year?
 
- * Servers and backups on Vultr: $200
- * Domain name on Gandi: $15
+ * Servers and backups on Digital Ocean: $300
+ * Domain name on Scaleway: $15
  * Apple Developer program: $100
 
 To operate properly LessPass costs us $315/year. For you the service is free.
