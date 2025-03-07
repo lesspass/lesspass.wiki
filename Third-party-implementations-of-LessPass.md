@@ -1,7 +1,7 @@
 ## LessPass core (stateless password generator only)
 
 * [HTML Standalone Lesspass](https://github.com/RodrigoWebDev/lessPass-standalone-html): A simple HTML that you can use with any browser. You can use/download it [here](https://lesspass-standalone-html.netlify.app/).
-* [RustedLessPass](https://rustedlesspass.github.io/)(https://github.com/RustedLessPass/RustedLessPass): WebApp or desktop app in [Rust](https://github.com/topics/rust) and [Tauri](https://github.com/topics/tauri). You can use it online [here](https://rustedlesspass.github.io/).
+* [RustedLessPass](https://github.com/RustedLessPass/RustedLessPass): WebApp or desktop app in [Rust](https://github.com/topics/rust) and [Tauri](https://github.com/topics/tauri). You can use it online [here](https://rustedlesspass.github.io/).
 * [lesspass.rs](https://github.com/71/lesspass.rs): CLI and Library in [Rust](https://github.com/topics/rust).
 * [LessPassGo](https://github.com/tuxlinuxien/lesspassgo): CLI in [Go](https://github.com/topics/go).
 * [LPCLI](https://github.com/monolifed/lpcli): CLI in [C](https://github.com/topics/c) (the repository is archived, but the code is fully functional).
