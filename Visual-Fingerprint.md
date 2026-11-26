@@ -32,8 +32,12 @@ There is a partial mitigation implemented that helps a bit if you type quickly.
 
 ## CLI
 
-Visual Fingerprint is also supported, but not all configuration works. Below we describe the configuration know to work:
-Note: visual fingerprint is generated when you type the master password. Thus, if you set `LESSPASS_MASTER_PASSWORD` variable, you won't be asked for it your password will be printed directly.
+Visual Fingerprint is also supported in CLI, but not all configuration works. Below we describe the configuration know to work:
+
+Note: 
+* visual fingerprint is generated dynamically when you type the master password
+* Since `10.3.1`, `--only-fingerprint` flag enable one to generate the fingerprint without generating any password (used when automating the generation of multiple passwords, cf. [#936](https://github.com/lesspass/lesspass/pull/936))
+
 
 |OS | Terminal app | Multiplexer | Shell | Status | Notes
 | --- | --- | --- | --- | --- | --- 
